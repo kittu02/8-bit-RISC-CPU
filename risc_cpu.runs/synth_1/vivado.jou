@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sat Feb 14 16:08:47 2026
+# Process ID         : 24640
+# Current directory  : C:/Users/KIRTAN/risc_cpu/risc_cpu.runs/synth_1
+# Command line       : vivado.exe -log fpga_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fpga_wrapper.tcl
+# Log file           : C:/Users/KIRTAN/risc_cpu/risc_cpu.runs/synth_1/fpga_wrapper.vds
+# Journal file       : C:/Users/KIRTAN/risc_cpu/risc_cpu.runs/synth_1\vivado.jou
+# Running On         : KIRTANs-IP
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) Ultra 5 125H
+# CPU Frequency      : 2995 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 18
+# Host memory        : 16833 MB
+# Swap memory        : 4160 MB
+# Total Virtual      : 20993 MB
+# Available Virtual  : 5447 MB
+#-----------------------------------------------------------
+source fpga_wrapper.tcl -notrace
